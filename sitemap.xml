@@ -1,8 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset 
-  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://voealtoaudiovisual.github.io/fotografoervalia/</loc>
-    <lastmod>2025-04-30</lastmod>
+    <lastmod>2026-12-18</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://voealtoaudiovisual.github.io/fotografoervalia/portfolio.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://voealtoaudiovisual.github.io/fotografoervalia/servicos.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://voealtoaudiovisual.github.io/fotografoervalia/casamentos-e-festas.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://voealtoaudiovisual.github.io/fotografoervalia/shows-e-clipes.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://voealtoaudiovisual.github.io/fotografoervalia/empresas-e-drone.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://voealtoaudiovisual.github.io/fotografoervalia/sobre.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://voealtoaudiovisual.github.io/fotografoervalia/contato.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
   </url>
 </urlset>
