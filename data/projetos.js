@@ -103,7 +103,7 @@ window.VOE_ALTO = {
       start: 0,
       isShort: false,
       duracaoLabel: "Institucional · YouTube",
-      fallbackThumb: "assets/img/portfolio/thumb/drone-noturno-praca-igreja.webp",
+      fallbackThumb: "assets/img/portfolio/thumb/drone-cachoeira-aerea.webp",
       w: 760,
       h: 428,
       destaque: true
@@ -127,7 +127,7 @@ window.VOE_ALTO = {
       destaque: false
     },
 
-    /* ===================== CASAMENTOS (7 FOTOS) ===================== */
+    /* ===================== CASAMENTOS (10 FOTOS) ===================== */
     {
       id: "casamento-kely-bruno-saida",
       tipo: "foto",
@@ -145,6 +145,86 @@ window.VOE_ALTO = {
       destaque: true
     },
     {
+      id: "casamento-noiva-janela-madeira",
+      tipo: "foto",
+      categoria: "casamentos",
+      categoriaLabel: "Casamentos",
+      titulo: "Casamento",
+      subtitulo: "Making of da noiva antes da cerimônia de casamento",
+      alt: "Noiva sorrindo em frente a janela de madeira com flores antes da cerimônia de casamento",
+      thumb: "assets/img/portfolio/thumb/casamento-noiva-janela-madeira.webp",
+      full: "assets/img/portfolio/full/casamento-noiva-janela-madeira.webp",
+      w: 760,
+      h: 506,
+      fullW: 1600,
+      fullH: 1066,
+      destaque: false
+    },
+    {
+      id: "casamento-ana-cerimonia-altar",
+      tipo: "foto",
+      categoria: "casamentos",
+      categoriaLabel: "Casamentos",
+      titulo: "Casamento",
+      subtitulo: "Cerimônia de casamento registrada em Ervália-MG e região",
+      alt: "Noivos lado a lado diante do altar na igreja durante a cerimônia de casamento",
+      thumb: "assets/img/portfolio/thumb/casamento-ana-cerimonia-altar.webp",
+      full: "assets/img/portfolio/full/casamento-ana-cerimonia-altar.webp",
+      w: 506,
+      h: 760,
+      fullW: 1066,
+      fullH: 1600,
+      destaque: false
+    },
+    {
+      id: "casamento-noivos-daminhas",
+      tipo: "foto",
+      categoria: "casamentos",
+      categoriaLabel: "Casamentos",
+      titulo: "Casamento",
+      subtitulo: "Noivos com daminhas na cerimônia de casamento",
+      alt: "Casal de noivos posando ao lado de cinco daminhas de branco diante de arco floral",
+      thumb: "assets/img/portfolio/thumb/casamento-noivos-daminhas.webp",
+      full: "assets/img/portfolio/full/casamento-noivos-daminhas.webp",
+      w: 506,
+      h: 760,
+      fullW: 1066,
+      fullH: 1600,
+      destaque: false
+    },
+    {
+      id: "casamento-ana-noiva-porta",
+      tipo: "foto",
+      categoria: "casamentos",
+      categoriaLabel: "Casamentos",
+      titulo: "Casamento",
+      subtitulo: "Fotografia de casamento na Zona da Mata Mineira",
+      alt: "Retrato da noiva de vestido branco ao lado de porta rústica antes do casamento",
+      thumb: "assets/img/portfolio/thumb/casamento-ana-noiva-porta.webp",
+      full: "assets/img/portfolio/full/casamento-ana-noiva-porta.webp",
+      w: 506,
+      h: 760,
+      fullW: 1066,
+      fullH: 1600,
+      destaque: false
+    },
+    {
+      id: "casamento-noiva-making-of-cortina",
+      tipo: "foto",
+      categoria: "casamentos",
+      categoriaLabel: "Casamentos",
+      titulo: "Casamento",
+      subtitulo: "Retrato da noiva no making of de casamento",
+      alt: "Retrato da noiva enquadrada entre cortinas brancas durante preparação do casamento",
+      thumb: "assets/img/portfolio/thumb/casamento-noiva-making-of-cortina.webp",
+      full: "assets/img/portfolio/full/casamento-noiva-making-of-cortina.webp",
+      w: 760,
+      h: 506,
+      fullW: 1600,
+      fullH: 1066,
+      destaque: false
+    },
+    {
       id: "casamento-noiva-montanhas",
       tipo: "foto",
       categoria: "casamentos",
@@ -158,7 +238,7 @@ window.VOE_ALTO = {
       h: 760,
       fullW: 1066,
       fullH: 1600,
-      destaque: true
+      destaque: false
     },
     {
       id: "casamento-entrada-igreja",
@@ -190,22 +270,6 @@ window.VOE_ALTO = {
       h: 506,
       fullW: 1600,
       fullH: 1066,
-      destaque: false
-    },
-    {
-      id: "casamento-aliancas-terco",
-      tipo: "foto",
-      categoria: "casamentos",
-      categoriaLabel: "Casamentos",
-      titulo: "Casamento",
-      subtitulo: "Detalhes da cerimônia de casamento em Ervália-MG e região",
-      alt: "Detalhe das mãos dos noivos segurando as alianças douradas e um terço de pérolas durante o casamento",
-      thumb: "assets/img/portfolio/thumb/casamento-aliancas-terco.webp",
-      full: "assets/img/portfolio/full/casamento-aliancas-terco.webp",
-      w: 506,
-      h: 760,
-      fullW: 1066,
-      fullH: 1600,
       destaque: false
     },
     {
@@ -241,7 +305,39 @@ window.VOE_ALTO = {
       destaque: false
     },
 
-    /* ===================== BATIZADOS (5 FOTOS) ===================== */
+    /* ===================== BATIZADOS (7 FOTOS — CAPA: batizado-222-capa) ===================== */
+    {
+      id: "batizado-222-capa",
+      tipo: "foto",
+      categoria: "batizados",
+      categoriaLabel: "Batizados",
+      titulo: "Batizado",
+      subtitulo: "Fotografia de batizado em Ervália-MG e região",
+      alt: "Bebê olhando por cima do ombro da mãe no banco da igreja durante a cerimônia de batizado",
+      thumb: "assets/img/portfolio/thumb/batizado-222-capa.webp",
+      full: "assets/img/portfolio/full/batizado-222-capa.webp",
+      w: 760,
+      h: 506,
+      fullW: 1600,
+      fullH: 1066,
+      destaque: true
+    },
+    {
+      id: "batizado-familia-banco-igreja",
+      tipo: "foto",
+      categoria: "batizados",
+      categoriaLabel: "Batizados",
+      titulo: "Batizado",
+      subtitulo: "Cobertura fotográfica de batizado na igreja",
+      alt: "Pai segurando bebê no colo durante cerimônia de batizado ao lado da família no banco da igreja",
+      thumb: "assets/img/portfolio/thumb/batizado-familia-banco-igreja.webp",
+      full: "assets/img/portfolio/full/batizado-familia-banco-igreja.webp",
+      w: 506,
+      h: 760,
+      fullW: 1066,
+      fullH: 1600,
+      destaque: false
+    },
     {
       id: "batizado-bebe-sorrindo-igreja",
       tipo: "foto",
@@ -256,7 +352,7 @@ window.VOE_ALTO = {
       h: 506,
       fullW: 1600,
       fullH: 1066,
-      destaque: true
+      destaque: false
     },
     {
       id: "batizado-familia-corredor-igreja",
@@ -323,7 +419,7 @@ window.VOE_ALTO = {
       destaque: false
     },
 
-    /* ===================== EVENTOS SOCIAIS (7 FOTOS) ===================== */
+    /* ===================== EVENTOS SOCIAIS (6 FOTOS) ===================== */
     {
       id: "debutante-15-anos-capela",
       tipo: "foto",
@@ -371,22 +467,6 @@ window.VOE_ALTO = {
       fullW: 1066,
       fullH: 1600,
       destaque: true
-    },
-    {
-      id: "cha-revelacao-casal-gestante",
-      tipo: "foto",
-      categoria: "eventos-sociais",
-      categoriaLabel: "Eventos Sociais",
-      titulo: "Chá Revelação",
-      subtitulo: "Fotografia de eventos sociais e celebrações em família",
-      alt: "Futuros pais vestidos de branco sorrindo abraçados ao ar livre durante o chá revelação",
-      thumb: "assets/img/portfolio/thumb/cha-revelacao-casal-gestante.webp",
-      full: "assets/img/portfolio/full/cha-revelacao-casal-gestante.webp",
-      w: 506,
-      h: 760,
-      fullW: 1066,
-      fullH: 1600,
-      destaque: false
     },
     {
       id: "aniversario-infantil-bolhas-noite",
@@ -503,7 +583,7 @@ window.VOE_ALTO = {
       destaque: false
     },
 
-    /* ===================== SHOWS E CLIPES (8 FOTOS) ===================== */
+    /* ===================== SHOWS E CLIPES (7 FOTOS) ===================== */
     {
       id: "show-palco-iluminacao-banda",
       tipo: "foto",
@@ -530,22 +610,6 @@ window.VOE_ALTO = {
       alt: "Vocalista de banda de rock de braços abertos cantando sob intensa iluminação azul no palco",
       thumb: "assets/img/portfolio/thumb/show-vocalista-luz-azul.webp",
       full: "assets/img/portfolio/full/show-vocalista-luz-azul.webp",
-      w: 760,
-      h: 506,
-      fullW: 1600,
-      fullH: 1066,
-      destaque: true
-    },
-    {
-      id: "show-cantor-feixes-de-luz",
-      tipo: "foto",
-      categoria: "shows-clipes",
-      categoriaLabel: "Shows e Clipes",
-      titulo: "Show ao Vivo",
-      subtitulo: "Cobertura de shows, festivais e gravação de clipes musicais",
-      alt: "Vocalista de chapéu cantando no palco com raios de luz branca irradiando atrás dele",
-      thumb: "assets/img/portfolio/thumb/show-cantor-feixes-de-luz.webp",
-      full: "assets/img/portfolio/full/show-cantor-feixes-de-luz.webp",
       w: 760,
       h: 506,
       fullW: 1600,
@@ -635,6 +699,22 @@ window.VOE_ALTO = {
 
     /* ===================== ENSAIOS FOTOGRÁFICOS (5 FOTOS) ===================== */
     {
+      id: "ensaio-vestido-dourado-jardim",
+      tipo: "foto",
+      categoria: "ensaios",
+      categoriaLabel: "Ensaios",
+      titulo: "Ensaio Externo",
+      subtitulo: "Ensaio fotográfico externo em Ervália-MG e região",
+      alt: "Jovem em ensaio fotográfico externo usando vestido longo dourado em jardim arborizado",
+      thumb: "assets/img/portfolio/thumb/ensaio-vestido-dourado-jardim.webp",
+      full: "assets/img/portfolio/full/ensaio-vestido-dourado-jardim.webp",
+      w: 506,
+      h: 760,
+      fullW: 1066,
+      fullH: 1600,
+      destaque: true
+    },
+    {
       id: "ensaio-por-do-sol-serra",
       tipo: "foto",
       categoria: "ensaios",
@@ -648,7 +728,7 @@ window.VOE_ALTO = {
       h: 760,
       fullW: 1600,
       fullH: 1600,
-      destaque: true
+      destaque: false
     },
     {
       id: "ensaio-editorial-pb-montanhas",
@@ -663,22 +743,6 @@ window.VOE_ALTO = {
       w: 760,
       h: 760,
       fullW: 1600,
-      fullH: 1600,
-      destaque: false
-    },
-    {
-      id: "ensaio-casal-gestante-externo",
-      tipo: "foto",
-      categoria: "ensaios",
-      categoriaLabel: "Ensaios",
-      titulo: "Ensaio Gestante",
-      subtitulo: "Ensaio de gestante e casal ao ar livre",
-      alt: "Casal gestante vestido de branco encostando a testa em abraço afetuoso em ensaio ao ar livre",
-      thumb: "assets/img/portfolio/thumb/ensaio-casal-gestante-externo.webp",
-      full: "assets/img/portfolio/full/ensaio-casal-gestante-externo.webp",
-      w: 506,
-      h: 760,
-      fullW: 1066,
       fullH: 1600,
       destaque: false
     },
@@ -715,14 +779,30 @@ window.VOE_ALTO = {
       destaque: false
     },
 
-    /* ===================== DRONE E EVENTOS GERAIS (6 FOTOS) ===================== */
+    /* ===================== DRONE E EVENTOS GERAIS (11 FOTOS) ===================== */
+    {
+      id: "drone-cachoeira-aerea",
+      tipo: "foto",
+      categoria: "drone-eventos",
+      categoriaLabel: "Drone e Eventos Gerais",
+      titulo: "Drone",
+      subtitulo: "Imagens aéreas com drone em cachoeiras e turismo regional",
+      alt: "Foto aérea captada com drone mostrando cachoeira cercada por mata verde e rio cristalino em Minas Gerais",
+      thumb: "assets/img/portfolio/thumb/drone-cachoeira-aerea.webp",
+      full: "assets/img/portfolio/full/drone-cachoeira-aerea.webp",
+      w: 760,
+      h: 542,
+      fullW: 1600,
+      fullH: 1142,
+      destaque: true
+    },
     {
       id: "drone-noturno-praca-igreja",
       tipo: "foto",
       categoria: "drone-eventos",
       categoriaLabel: "Drone e Eventos Gerais",
       titulo: "Drone",
-      subtitulo: "Imagens aéreas com drone em Ervália-MG e região",
+      subtitulo: "Imagens aéreas noturnas com drone em Ervália-MG e região",
       alt: "Fotografia aérea noturna feita com drone mostrando praça iluminada, igreja e público reunido em evento",
       thumb: "assets/img/portfolio/thumb/drone-noturno-praca-igreja.webp",
       full: "assets/img/portfolio/full/drone-noturno-praca-igreja.webp",
@@ -730,7 +810,23 @@ window.VOE_ALTO = {
       h: 760,
       fullW: 900,
       fullH: 1600,
-      destaque: true
+      destaque: false
+    },
+    {
+      id: "evento-cultural-capoeira-coimbra",
+      tipo: "foto",
+      categoria: "drone-eventos",
+      categoriaLabel: "Drone e Eventos Gerais",
+      titulo: "Evento Cultural",
+      subtitulo: "Cobertura de capoeira e eventos culturais em Coimbra-MG e região",
+      alt: "Crianças e jovens uniformizados em evento cultural de capoeira diante de instrumentos musicais",
+      thumb: "assets/img/portfolio/thumb/evento-cultural-capoeira-coimbra.webp",
+      full: "assets/img/portfolio/full/evento-cultural-capoeira-coimbra.webp",
+      w: 760,
+      h: 506,
+      fullW: 1600,
+      fullH: 1066,
+      destaque: false
     },
     {
       id: "evento-cultural-pirofagia-noite",
@@ -746,7 +842,7 @@ window.VOE_ALTO = {
       h: 760,
       fullW: 1600,
       fullH: 1600,
-      destaque: true
+      destaque: false
     },
     {
       id: "evento-cultural-capoeira-recria",
@@ -762,6 +858,54 @@ window.VOE_ALTO = {
       h: 506,
       fullW: 1600,
       fullH: 1066,
+      destaque: false
+    },
+    {
+      id: "cavalgada-multidao-estrada",
+      tipo: "foto",
+      categoria: "drone-eventos",
+      categoriaLabel: "Drone e Eventos Gerais",
+      titulo: "Cavalgada",
+      subtitulo: "Cobertura fotográfica de cavalgada em Ervália-MG e região",
+      alt: "Grande comitiva de cavalgada desfilando em estrada com bandeiras e montanhas ao fundo",
+      thumb: "assets/img/portfolio/thumb/cavalgada-multidao-estrada.webp",
+      full: "assets/img/portfolio/full/cavalgada-multidao-estrada.webp",
+      w: 506,
+      h: 760,
+      fullW: 1066,
+      fullH: 1600,
+      destaque: false
+    },
+    {
+      id: "cavalgada-amazona-chapeu",
+      tipo: "foto",
+      categoria: "drone-eventos",
+      categoriaLabel: "Drone e Eventos Gerais",
+      titulo: "Cavalgada",
+      subtitulo: "Fotografia de cavalgada regional na Zona da Mata Mineira",
+      alt: "Amazona sorrindo montada a cavalo usando chapéu e camisa bordô durante cavalgada",
+      thumb: "assets/img/portfolio/thumb/cavalgada-amazona-chapeu.webp",
+      full: "assets/img/portfolio/full/cavalgada-amazona-chapeu.webp",
+      w: 570,
+      h: 760,
+      fullW: 1200,
+      fullH: 1600,
+      destaque: false
+    },
+    {
+      id: "cavalgada-retrato-banco-madeira",
+      tipo: "foto",
+      categoria: "drone-eventos",
+      categoriaLabel: "Drone e Eventos Gerais",
+      titulo: "Cavalgada",
+      subtitulo: "Registro de cavalgada e eventos ao ar livre",
+      alt: "Jovem de chapéu e botas posando em banco de madeira durante evento de cavalgada",
+      thumb: "assets/img/portfolio/thumb/cavalgada-retrato-banco-madeira.webp",
+      full: "assets/img/portfolio/full/cavalgada-retrato-banco-madeira.webp",
+      w: 570,
+      h: 760,
+      fullW: 1200,
+      fullH: 1600,
       destaque: false
     },
     {
